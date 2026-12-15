@@ -24,4 +24,3 @@ subtract--cli/
 ├── tests/
 │   ├── __init__.py
 │   └── test_tracker_service.py   # Unit test (unittest)
-└── design.md                     # Dokumen spesifikasi ini
