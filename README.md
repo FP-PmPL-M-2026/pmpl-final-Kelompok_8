@@ -41,5 +41,5 @@ subtrack_cli/
    ```
 3. Jalankan pengujian unit (*unit testing*):
    ```bash
-   python -m unittest discover -s tests -v
+   python -m unittest discover -s tests -p "*_test.py" -v
    ```
